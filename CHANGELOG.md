@@ -5,6 +5,7 @@
 ### Dokumentasi
 
 - Memperjelas README proyek, panduan menjalankan prototipe, dan urutan demonstrasi untuk peninjauan Worksheet 12.
+- Menata PRD mengikuti urutan template dosen, dengan persona, sasaran produk, kebutuhan, aturan KRS, skenario pengguna, dan kriteria penerimaan yang disesuaikan untuk Ruang KRS.
 
 ## 1.0.0
 
