@@ -1,6 +1,10 @@
 # Changelog Ruang KRS
 
-## Unreleased
+## 30 November 2026 · Portal semester 7
+
+- Memindahkan titik masuk ke `ruang-krs/index.html` dan menghapus empat berkas aplikasi lama dari akar repositori.
+- Menyalin portal dengan 26 mata kuliah, kelas A–I, batas 24 SKS, pemeriksaan bentrok, dan penguncian pengambilan ulang untuk nilai A.
+- Menyesuaikan penyimpanan agar varian PRD memiliki draf dan hasil tersendiri serta dapat membaca pilihan lama pada origin yang sama.
 
 ### Dokumentasi
 

@@ -1,32 +1,21 @@
 # Ruang KRS — Versi PRD
 
-Ruang KRS adalah prototipe pengisian Kartu Rencana Studi untuk mahasiswa Universitas Muhammadiyah Malang. Proyek Worksheet 12 Rekayasa Interaksi ini menerapkan kebutuhan dari Worksheet 8, terutama kejelasan informasi kelas dan pemeriksaan bentrok sebelum pemilihan.
+Proyek Worksheet 12 Rekayasa Interaksi ini memuat aplikasi simulasi pemilihan kelas untuk mahasiswa semester 7. Implementasi portal disalin dari versi PRD + Skill pada commit [abc3cfe](https://github.com/Andrakkkk/ruang-krs-prd-plus-skill/commit/abc3cfec9b599bf892f7284013ebe4520f9f38fe). Dokumen acuan repositori ini adalah [PRD](PRD.md). Riwayat perubahan tersedia di [changelog](CHANGELOG.md).
 
-Versi ini menggunakan PRD sebagai acuan implementasi. Prototipe terdiri dari lima layar yang terhubung melalui alur penawaran mata kuliah, pilihan kelas, detail kelas, tinjauan draf, dan hasil simulasi. Data kelas, batas 8 SKS, dan hasil pengajuan bersifat simulasi.
+## Menjalankan aplikasi
 
-[Spesifikasi kebutuhan produk (PRD)](PRD.md) · [Catatan perubahan](CHANGELOG.md)
+Setelah mengunduh atau mengkloning repositori, buka [ruang-krs/index.html](ruang-krs/index.html) di browser. Aplikasi dapat digunakan secara luring. Seluruh HTML, CSS, dan JavaScript berada di [folder aplikasi](ruang-krs/).
 
-## Menjalankan prototipe
+Untuk menjalankannya melalui server lokal, jalankan perintah berikut dari direktori repositori, lalu buka [Ruang KRS](http://localhost:8000/ruang-krs/).
 
-Buka `index.html` di peramban dengan JavaScript aktif. Pertahankan seluruh berkas sumber dalam satu folder. Prototipe dapat dijalankan secara luring tanpa memasang dependensi.
-
-Jika peramban membatasi penyimpanan dari berkas lokal, jalankan perintah berikut dari folder repositori menggunakan Python.
-
-```powershell
+```sh
 python -m http.server 8000
 ```
 
-Buka [Ruang KRS di server lokal](http://localhost:8000/). Untuk memuat kembali draf dan hasil, gunakan alamat dan profil peramban yang sama.
+## Skenario demo
 
-## Skenario demonstrasi
+1. Filter katalog ke semester 1. Dasar Pemrograman sudah bernilai A sehingga semua kelasnya terkunci. Kalkulus bernilai B dan dapat diulang selama jadwal, kuota, dan beban studi memungkinkan.
+2. Pilih Rekayasa Interaksi A. Analisis Data A akan menampilkan bentrok pada Senin pukul 09.00–09.40 WIB. Pilih Analisis Data B untuk melanjutkan.
+3. Tinjau draf dan simpan hasil. Batas simulasi adalah 24 SKS. Katalog memuat 26 mata kuliah semester 1, 3, 5, dan 7, masing-masing dengan kelas A–I.
 
-1. Di **Penawaran**, cari `UX301` dan bandingkan dua kelas Rekayasa Interaksi. Buka Kelas A, pilih **Tambah ke draf**, lalu periksa nama kelas sebelum mengonfirmasi. Total draf menjadi **3 dari 8 SKS**.
-2. Buka **Analisis Data Kelas A**. Prototipe menampilkan bentrok dengan Rekayasa Interaksi Kelas A pada Senin **09.00–09.40 WIB**. Gunakan **Lihat pilihan kelas lain** untuk memilih Analisis Data Kelas B pada Rabu. Total draf menjadi **6 dari 8 SKS**.
-3. Buka **Draf**, periksa pilihan dan total SKS, lalu pilih **Konfirmasi simulasi**. Periksa daftar kelas pada layar **Hasil** dan muat ulang halaman untuk memastikan hasil tetap tersedia.
-4. Pilih **Mulai pengisian baru** untuk membuka draf kosong. Hasil sebelumnya tetap tersedia hingga pengajuan baru berhasil disimpan.
-
-Untuk memeriksa kondisi tambahan, buka Etika Profesi Kelas A yang penuh dan Kelas B yang belum memiliki jadwal. Desain Produk Digital Kelas A dapat ditambahkan ketika draf hanya berisi Rekayasa Interaksi Kelas A karena jadwalnya berurutan pada pukul 09.40 WIB. Jika draf sudah berisi 6 SKS, menambah kelas 3 SKS akan melampaui batas simulasi.
-
-## Penyimpanan dan lingkup
-
-Prototipe menyimpan kode kelas demo secara lokal dengan draf terpisah dari hasil terakhir. Jika penyimpanan gagal, layar menampilkan pemberitahuan dan draf tetap tersedia selama halaman terbuka. Prototipe menggunakan data simulasi tanpa integrasi ke InfoKHS UMM. Daftar hasil menampilkan hari dan jam setiap kelas. Matriks jadwal mingguan dicatat sebagai pengembangan lanjutan di PRD.
+Draf dan hasil tersimpan secara lokal. Pada server dan profil browser yang sama, aplikasi membaca pilihan dari versi PRD sebelumnya. Saat membuka berkas langsung, akses ke penyimpanan mengikuti ketentuan browser untuk alamat berkas tersebut.
