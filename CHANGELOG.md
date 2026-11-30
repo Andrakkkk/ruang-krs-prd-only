@@ -1,5 +1,12 @@
 # Changelog Ruang KRS
 
+## 30 November 2026 · Presentasi progres Worksheet 12
+
+- Menampilkan seluruh PRD versi 1.1 di README beserta tautan demo, source code, dan changelog.
+- Mengaktifkan deployment GitHub Pages dari cabang `main` untuk aplikasi di folder `ruang-krs/`.
+- Memeriksa demo publik di Chrome pada lebar 360 px. Filter semester dan nilai, penguncian kelas bernilai A, pengembalian fokus dari silabus, dan penyimpanan hasil hingga muat ulang lulus.
+
+
 ## 30 November 2026 · Portal semester 7
 
 - Memindahkan titik masuk ke `ruang-krs/index.html` dan menghapus empat berkas aplikasi lama dari akar repositori.
