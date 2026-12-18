@@ -2,7 +2,11 @@
 
 [Demo web](https://andrakkkk.github.io/ruang-krs-prd-only/ruang-krs/) · [Source code](ruang-krs/) · [Changelog](CHANGELOG.md)
 
-Prototipe ini membantu mahasiswa membandingkan jadwal kelas, menyusun draf hingga 24 SKS, dan menyimpan hasil simulasi KRS. Dokumen ini memuat kebutuhan produk untuk progres Worksheet 12. Implementasi portal mengikuti [versi yang disalin dari repo PRD + UX Skill](https://github.com/Andrakkkk/ruang-krs-prd-plus-skill/commit/abc3cfec9b599bf892f7284013ebe4520f9f38fe).
+Prototipe ini membantu mahasiswa membandingkan jadwal kelas, menyusun draf hingga 24 SKS, dan menyimpan hasil simulasi KRS. Implementasi portal mengikuti [versi yang disalin dari repo PRD + UX Skill](https://github.com/Andrakkkk/ruang-krs-prd-plus-skill/commit/abc3cfec9b599bf892f7284013ebe4520f9f38fe).
+
+**Berkas proyek Worksheet 13** · [Aplikasi PHP](ruang-krs/index.php) · [Database SQLite dan data awal](database/katalog.sql) · [Petunjuk menjalankan PHP](database/README.md)
+
+Demo GitHub Pages menjalankan versi statis. Untuk menjalankan katalog dari database, gunakan PHP 8 dengan PDO SQLite dan buka `/index.php` pada server lokal. Kedua mode menyediakan 26 mata kuliah dengan 234 kelas. Draf dan hasil tersimpan di peramban.
 
 ## Product Requirements Document
 

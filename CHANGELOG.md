@@ -1,5 +1,11 @@
 # Changelog Ruang KRS
 
+## 18 Desember 2026 · Katalog PHP dan SQLite
+
+- Menambahkan halaman PHP yang membaca tabel mata kuliah dan kelas dari SQLite. Ekspor SQL menggunakan sumber data yang sama dengan demo GitHub Pages.
+- Menyertakan petunjuk instalasi dan pemeriksaan jumlah mata kuliah serta kelas.
+- Memeriksa pemilihan, penolakan bentrok, penggantian F ke B dan pemuatan ulang hasil 6 SKS melalui server PHP lokal. Navigasi versi ini masih menunjukkan beban draf saat melihat hasil.
+
 ## 30 November 2026 · Presentasi progres Worksheet 12
 
 - Menampilkan seluruh PRD versi 1.1 di README beserta tautan demo, source code, dan changelog.

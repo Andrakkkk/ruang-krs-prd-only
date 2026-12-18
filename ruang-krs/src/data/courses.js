@@ -55,7 +55,9 @@
   const periods = [['08.00', '09.40'], ['10.00', '11.40'], ['13.00', '14.40']];
   const slots = weekdays.flatMap(day => periods.map(([start, end]) => ({ day, start, end })));
 
-  const courses = curriculum.map(([code, name, semester, credits, grade, lecturer, topics], index) => {
+  // index.php embeds the SQLite catalog. The static site and SQL exporter use the local fixture.
+  const embedded = typeof document !== 'undefined' && document.getElementById('catalog-sqlite');
+  const courses = embedded ? JSON.parse(embedded.textContent) : curriculum.map(([code, name, semester, credits, grade, lecturer, topics], index) => {
     const original = originalOfferings.find(course => course.code === code);
     const options = Array.from('ABCDEFGHI', (letter, section) => {
       // Keep existing class IDs and A/B schedules for saved drafts and demo links.
