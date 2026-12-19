@@ -64,7 +64,7 @@
       ${screens[route.page](viewState)}`;
 
     const pageTitle = route.option ? fullName(route.option) : document.getElementById('page-heading').textContent;
-    document.title = `${pageTitle} Â· Ruang KRS`;
+    document.title = `${pageTitle} · Ruang KRS`;
     if (focusId) document.getElementById(focusId)?.focus({ preventScroll: true });
   }
 

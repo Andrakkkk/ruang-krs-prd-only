@@ -1,5 +1,9 @@
 # Changelog Ruang KRS
 
+## 19 Desember 2026 · Perbaikan teks antarmuka
+
+- Memperbaiki karakter pemisah pada judul tab dan catatan simulasi di bagian bawah halaman. Katalog, aturan pemilihan kelas, dan penyimpanan KRS tetap sama.
+
 ## 18 Desember 2026 · Katalog PHP dan SQLite
 
 - Menambahkan halaman PHP yang membaca tabel mata kuliah dan kelas dari SQLite. Ekspor SQL menggunakan sumber data yang sama dengan demo GitHub Pages.
